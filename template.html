@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Moth at the Window — Printable Ornament Template</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; color: #1d1d1d; font-family: Arial, Helvetica, sans-serif; }
+  .page { position: relative; width: 297mm; height: 210mm; padding: 12mm 14mm; overflow: hidden; }
+  h1 { font-size: 17pt; margin: 0 0 1.5mm; font-family: Georgia, serif; font-weight: 500; }
+  .sub { font-size: 8.6pt; color: #555; margin: 0 0 6mm; max-width: 250mm; }
+  .row { display: flex; gap: 18mm; align-items: flex-start; justify-content: center; }
+  .piece { position: relative; width: 96mm; height: 112mm; }
+  .piece h2 { font-size: 9pt; text-transform: uppercase; letter-spacing: .12em; text-align: center; margin: 0 0 6mm; color: #333; font-weight: 700; }
+  .shape { position: absolute; left: 8mm; top: 13mm; width: 80mm; height: 80mm; }
+  .disc { position: absolute; left: 0; top: 0; width: 80mm; height: 80mm; border-radius: 50%; overflow: hidden; border: 0.6mm solid #222; z-index: 1; background: #0a1711; }
+  .disc img { position: absolute; width: 175%; height: auto; max-width: none; left: -37.5%; top: -46.25%; display: block; }
+  .tab { position: absolute; top: 25mm; width: 10mm; height: 30mm; border: 0.45mm dashed #444; background: #fff; z-index: 0; }
+  .tab.left { left: -8.5mm; border-radius: 4mm 0 0 4mm; }
+  .tab.right { right: -8.5mm; border-radius: 0 4mm 4mm 0; }
+  .cut { position: absolute; inset: -0.1mm; width: 80mm; height: 80mm; border: 0.45mm dashed #777; border-radius: 50%; pointer-events: none; z-index: 2; }
+  .hole { position: absolute; left: 36.3mm; top: -5.5mm; width: 7.4mm; height: 7.4mm; border: 0.45mm solid #333; border-radius: 50%; background: #fff; z-index: 0; }
+  .piece .label { position: absolute; bottom: 0; left: 0; width: 96mm; text-align: center; font-size: 8pt; color: #444; }
+  .instructions { margin-top: 7mm; border-top: 0.3mm solid #bbb; padding-top: 4mm; font-size: 8.4pt; color: #333; line-height: 1.55; }
+  .instructions ol { margin: 1.5mm 0 0 5mm; padding: 0; }
+  .instructions li { margin-bottom: 1mm; }
+  .scissors { font-size: 7.8pt; color: #666; margin-top: 2mm; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>The Moth at the Window — Printable Christmas Ornament</h1>
+  <p class="sub">An original reversible paper ornament by the designer of the POIDH entry. Print on A4 at 100% scale (no “fit to page”). Each finished bauble is about 80 mm across. Merry Christmas!</p>
+
+  <div class="row">
+    <div class="piece">
+      <h2>Front · Night</h2>
+      <div class="shape">
+        <div class="hole"></div>
+        <div class="tab left"></div>
+        <div class="tab right"></div>
+        <div class="disc"><img src="front.png" alt="Night side"></div>
+        <div class="cut"></div>
+      </div>
+      <div class="label">Cut on the dashed circle · fold the glue tabs backward</div>
+    </div>
+    <div class="piece">
+      <h2>Reverse · Morning</h2>
+      <div class="shape">
+        <div class="hole"></div>
+        <div class="tab left"></div>
+        <div class="tab right"></div>
+        <div class="disc"><img src="back.png" alt="Morning side"></div>
+        <div class="cut"></div>
+      </div>
+      <div class="label">Cut on the dashed circle · fold the glue tabs backward</div>
+    </div>
+  </div>
+
+  <div class="instructions">
+    <b>To assemble:</b>
+    <ol>
+      <li>Print this page on A4 landscape at 100% scale (no “fit to page”); both faces are on the same sheet.</li>
+      <li>Cut out the two circles on the dashed lines, including the small round hanging loop at the top and the glue tabs at the sides.</li>
+      <li>Fold the side glue tabs backward (away from the printed design). Attach a 10–12 cm loop of ribbon or thread through the top tab, then glue the two circles back-to-back, aligning the images so the loop is sandwiched at the top.</li>
+      <li>Press flat for a minute, fluff the tabs, and hang on the tree. One side shows the midnight vigil; turn it around for the golden morning.</li>
+    </ol>
+    <div class="scissors">Tip: print on 200–250 gsm card stock for a sturdier ornament. Original digital illustration — “The Moth at the Window”.</div>
+  </div>
+</div>
+</body>
+</html>
